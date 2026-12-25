@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "fastlyy": {
+      "serverUrl": "https://api.fastlyy.com/api/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer fstl_YOUR_FASTLYY_API_KEY"
+      }
+    }
+  }
+}

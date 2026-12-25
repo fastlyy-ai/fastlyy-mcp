@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "fastlyy": {
+      "command": "python3",
+      "args": ["/ABS/PATH/TO/fastlyy/mcp-server/fastlyy_mcp_bridge.py"],
+      "env": {
+        "FASTLYY_API_KEY": "fstl_YOUR_FASTLYY_API_KEY",
+        "FASTLYY_MCP_URL": "https://api.fastlyy.com/api/v1/mcp"
+      }
+    }
+  }
+}

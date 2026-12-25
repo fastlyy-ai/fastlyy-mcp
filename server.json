@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.fastlyy-ai/fastlyy",
+  "title": "Fastlyy Job Search & Auto-Apply",
+  "description": "Search jobs, pull your matched Fastlyy feed, draft answers, and track applications via MCP.",
+  "websiteUrl": "https://fastlyy.com/mcp",
+  "repository": {
+    "url": "https://github.com/fastlyy-ai/fastlyy-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.fastlyy.com/api/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your Fastlyy MCP API key (e.g. 'Bearer fstl_...'). Get one at https://fastlyy.com/dashboard/mcp",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://api.fastlyy.com/api/v1/mcp/public"
+    }
+  ]
+}
